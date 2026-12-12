@@ -23,9 +23,9 @@ execute:
 
 Data Analysis for Decision-Making
 
-Matriculation number: YOUR NUMBER
+Matriculation number: 401305235
 
-Email: YOUR EMAIL
+Email: [tchakoutio.sloan\@stud.hs-fresenius.de](mailto:tchakoutio.sloan@stud.hs-fresenius.de)
 
 ## 1. Introduction
 
