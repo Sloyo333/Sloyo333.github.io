@@ -1,0 +1,282 @@
+------------------------------------------------------------------------
+
+------------------------------------------------------------------------
+
+---
+title: "Python vs. R"
+subtitle: "A Comparison of Syntax"
+author: "Sloan Hedi Tchakoutio"
+institute: "Fresenius University of Applied Sciences"
+date: "December 16th, 2026"
+format:
+  revealjs:
+    theme: simple
+    embed-resources: true
+    slide-number: true
+    width: 1280
+    height: 720
+    margin: 0.08
+    code-overflow: wrap
+execute:
+  enabled: false
+---
+
+Data Analysis for Decision-Making
+
+Matriculation number: YOUR NUMBER
+
+Email: YOUR EMAIL
+
+## 1. Introduction
+
+- Programming languages are essential for modern data analysis.
+- Python and R are widely used analytical tools.
+- Both support:
+  - Data processing
+  - Statistical analysis
+  - Data visualization
+- Differences in syntax and programming philosophy.
+
+**Research question:** How do Python and R differ in their approach to data analysis?
+
+[Source: Idrees (2024).]{.small}
+
+## 2. Advantages and Business Applications
+
+::::: columns
+::: {.column width="50%"}
+### Python
+
+- Readable syntax
+- Versatility
+- Machine learning
+- Automation
+- Extensive libraries
+
+**Business applications:**
+
+- Customer churn prediction
+- Automated sales reports
+:::
+
+::: {.column width="50%"}
+### R
+
+- Statistical analysis
+- Specialized statistical packages
+- Advanced data visualization
+- Research-oriented
+
+**Business applications:**
+
+- Sales forecasting
+- Marketing campaign analysis
+:::
+:::::
+
+[Source: Idrees (2024).]{.small}
+
+## 3. What Is Syntax?
+
+Syntax refers to the grammatical rules of a programming language.
+
+It determines how we write:
+
+- Variables
+- Functions
+- Operators
+- Data structures
+
+### Python vs. R
+
+- Python: general-purpose programming language.
+- R: designed for statistical computing.
+
+**Same analytical goal, different syntax.**
+
+[Sources: Shirer (2022); Python Software Foundation (2026); R Core Team (2025).]{.small}
+
+## 4. Practical Example: Calculating the Average
+
+| Marvin | Johanna | Alex | Laura |
+|-------:|--------:|-----:|------:|
+|     85 |      72 |   90 |    65 |
+
+::::: columns
+::: {.column width="50%"}
+### Python
+
+``` python
+data = [85, 72, 90, 65]
+
+average = sum(data) / len(data)
+
+print(average)
+```
+
+Result: 78.0
+:::
+
+::: {.column width="50%"}
+### R
+
+``` r
+scores <- c(85, 72, 90, 65)
+
+average <- mean(scores)
+
+print(average)
+```
+
+Result: 78
+:::
+:::::
+
+**Different syntax, identical result.**
+
+## 5. Syntax Comparison
+
+| Function              | Python        | R         |
+|-----------------------|---------------|-----------|
+| Assign a variable     | `=`           | `<-`      |
+| Store multiple values | `[ ]`         | `c()`     |
+| Calculate average     | `sum()/len()` | `mean()`  |
+| Display result        | `print()`     | `print()` |
+| Variable in example   | `data`        | `scores`  |
+
+[Sources: Python Software Foundation (2026); R Core Team (2025).]{.small}
+
+## 6. Assignments and Data Types
+
+::::: columns
+::: {.column width="50%"}
+### Python
+
+``` python
+scores = [72, 85, 91]
+
+mixed = [1, "two"]
+```
+
+- Assignment with `=`
+- Lists allow mixed data types.
+- Numbers and strings retain their types.
+:::
+
+::: {.column width="50%"}
+### R
+
+``` r
+scores <- c(72, 85, 91)
+
+mixed <- c(1, "two")
+```
+
+- Commonly assigns with `<-`
+- Atomic vectors use a common data type.
+- Both mixed values become characters.
+:::
+:::::
+
+[Sources: Python Software Foundation (2026); R Core Team (2025).]{.small}
+
+## 7. Indexing and Slicing
+
+::::: columns
+::: {.column width="50%"}
+### Python
+
+``` python
+scores = [72, 85, 91]
+
+scores[0]   # 72
+
+scores[0:2] # [72, 85]
+
+scores[-1]  # 91
+```
+
+- Starts at index 0.
+- Excludes the upper slice endpoint.
+- Negative indexing counts from the end.
+:::
+
+::: {.column width="50%"}
+### R
+
+``` r
+scores <- c(72, 85, 91)
+
+scores[1]   # 72
+
+scores[1:2] # 72 85
+
+scores[-1]  # 85 91
+```
+
+- Starts at index 1.
+- Includes both endpoints with `:`.
+- Negative indexing excludes positions.
+:::
+:::::
+
+[Sources: Python Software Foundation (2026); R Core Team (2025).]{.small}
+
+## 8. Interpretation and Limitations
+
+::::: columns
+::: {.column width="50%"}
+### Python
+
+- Less specialized for some statistical tasks.
+- Pure Python operations can be slower than compiled alternatives.
+- Often relies on external libraries.
+:::
+
+::: {.column width="50%"}
+### R
+
+- Syntax can be challenging for beginners.
+- Less commonly used for general-purpose programming.
+- Primarily focused on statistics and visualization.
+:::
+:::::
+
+**Important:** Performance depends on the task, implementation and libraries.
+
+[Source: Idrees (2024).]{.small}
+
+## 9. Conclusion
+
+- Both languages are powerful analytical tools.
+- Python offers versatility and automation.
+- R specializes in statistical computing.
+- Understanding syntax differences helps prevent errors.
+
+### Which language should we choose?
+
+The choice depends on:
+
+- Project requirements
+- User experience
+- Analytical objectives
+
+**Different languages, same analytical goals.**
+
+## 10. References {.smaller}
+
+Idrees, H. (2024). *Python vs. R: The battle of programming languages for data science*. Medium.
+
+[Read article](https://medium.com/@hassaanidrees7/python-vs-r-the-battle-of-programming-languages-for-data-science-ba4596945885)
+
+Python Software Foundation. (2026). *Python documentation*.
+
+<https://docs.python.org/3/>
+
+R Core Team. (2025). *R: A language and environment for statistical computing*. R Foundation for Statistical Computing.
+
+<https://www.R-project.org/>
+
+Shirer, D. L. (2022). Computer programming languages. *Salem Press Encyclopedia of Science*.
+
+[Read article](https://www.ebsco.com/research-starters/language-and-linguistics/computer-programming-languages)
