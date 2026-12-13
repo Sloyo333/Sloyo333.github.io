@@ -20,7 +20,13 @@ format:
 execute:
   enabled: false
 ---
+## Access the Handout
 
+Scan the QR code to access my handout.
+
+![](handout_qr.png){width=250px fig-align="center"}
+
+[Open the handout online](https://sloyo333.github.io/Handout.html)
 Data Analysis for Decision-Making
 
 Matriculation number: 401305235
@@ -30,14 +36,14 @@ Email: [tchakoutio.sloan\@stud.hs-fresenius.de](mailto:tchakoutio.sloan@stud.hs-
 ## 1. Introduction
 
 - Programming languages are essential for modern data analysis.
-- Python and R are widely used analytical tools.
+- Python and R: both widely used analytical tools.
 - Both support:
   - Data processing
   - Statistical analysis
   - Data visualization
 - Differences in syntax and programming philosophy.
 
-**Research question:** How do Python and R differ in their approach to data analysis?
+
 
 [Source: Idrees (2024).]{.small}
 
