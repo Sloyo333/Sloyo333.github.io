@@ -16,23 +16,25 @@ format:
   apaquarto-pdf:
     number-sections: false
 
-
+bibliography: references.bib
+nocite: |
+  @*
 lang: en
 ---
 
-\# Understanding Syntax: Python and R Compared
+# Understanding Syntax: Python and R Compared
 
-\## Introduction
+## Introduction
 
-Programming languages play a crucial role in the modern field of data analysis. Among the most widely used languages, Python and R are two leading tools. Both are powerful for statistical analysis, data processing, and the interpretation of large datasets. However, they differ in areas such as syntax and programming philosophy \[\@idrees2024\].
+Programming languages play a crucial role in the modern field of data analysis. Among the most widely used languages, Python and R are two leading tools. Both are powerful for statistical analysis, data processing, and the interpretation of large datasets. However, they differ in areas such as syntax and programming philosophy [@idrees2024].
 
-\## What Is Syntax?
+## What Is Syntax?
 
-The EBSCO article defines syntax as “A programming language’s syntax is the grammar that defines the rules for how its symbols, such as words, numbers, and punctuation marks, are used” \[\@shirer2022\]. In other words, syntax describes the rules for writing expressions and programs. It defines how elements such as variables, functions, operators, and data structures must be assembled so that code can be processed and executed correctly \[\@python2026; \@rcore2025\].
+The EBSCO article defines syntax as “A programming language’s syntax is the grammar that defines the rules for how its symbols, such as words, numbers, and punctuation marks, are used” [@shirer2022]. In other words, syntax describes the rules for writing expressions and programs. It defines how elements such as variables, functions, operators, and data structures must be assembled so that code can be processed and executed correctly [@python2026; @rcore2025].
 
-To understand the fundamental differences between the two languages, it is useful to compare their syntax and identify their strengths and weaknesses. This makes it easier to determine which language may be suitable for different analytical tasks. Python is a general-purpose language with extensive data-analysis libraries. R is a language and environment designed for statistical computing. The goal is to translate meaning rather than simply copy punctuation \[\@python2026; \@rcore2025\].
+To understand the fundamental differences between the two languages, it is useful to compare their syntax and identify their strengths and weaknesses. This makes it easier to determine which language may be suitable for different analytical tasks. Python is a general-purpose language with extensive data-analysis libraries. R is a language and environment designed for statistical computing. The goal is to translate meaning rather than simply copy punctuation [@python2026; @rcore2025].
 
-\## Comparing Basic Syntax: Calculating an Average
+## Comparing Basic Syntax: Calculating an Average
 
 ## Example: Calculating the Average Student Grade
 
@@ -66,21 +68,19 @@ print(average)
 
 Both programming languages calculate the same average grade of 78.
 
-
-The examples show that Python uses a list and combines \`sum()\` with \`len()\` to calculate the average. R uses a vector and the \`mean()\` function. Both languages use \`print()\` to display the result \[\@python2026; \@rcore2025\].
+The examples show that Python uses a list and combines \`sum()\` with \`len()\` to calculate the average. R uses a vector and the \`mean()\` function. Both languages use \`print()\` to display the result [@python2026; @rcore2025].
 
 | Function              | Python      | R       |
 |:----------------------|:------------|:--------|
 | Assign a variable     | =           | \<-     |
-| Store multiple values | \[\]        | c()     |
+| Store multiple values | []        | c()     |
 | Calculate average     | sum()/len() | mean()  |
 | Display result        | print()     | print() |
 | Example variable      | data        | scores  |
 
-\## Assignments
+## Assignments
 
-Python assigns values with \`=\`, whereas R commonly uses \`\<-\`, although the equal sign is also accepted in many contexts. Both languages can combine different data types, including text (strings) and numerical values. The distinction between data types is important when working with and calculating statistics \[\@python2026; \@rcore2025\].
-
+Python assigns values with \`=\`, whereas R commonly uses \`\<-\`, although the equal sign is also accepted in many contexts. Both languages can combine different data types, including text (strings) and numerical values. The distinction between data types is important when working with and calculating statistics [@python2026; @rcore2025].
 
 **Python**
 
@@ -104,10 +104,9 @@ scores <- c(72, 85, 91)
 mixed <- c(1, "two") # characters
 ```
 
+## Indexing and Slicing
 
-\## Indexing and Slicing
-
-Python lists start at index 0, and a slice excludes its upper endpoint. R indexing starts at 1, and the colon operator includes both endpoints. In Python, \`-1\` refers to the final item. In R, a negative index excludes the specified position. These differences can be confusing and may lead to errors when moving between the languages \[\@python2026; \@rcore2025\].
+Python lists start at index 0, and a slice excludes its upper endpoint. R indexing starts at 1, and the colon operator includes both endpoints. In Python, \`-1\` refers to the final item. In R, a negative index excludes the specified position. These differences can be confusing and may lead to errors when moving between the languages [@python2026; @rcore2025].
 
 **Python**
 
@@ -139,10 +138,9 @@ scores[1:2] # 72 85
 scores[-1]  # 85 91
 ```
 
+## Functions and Vectorization
 
-\## Functions and Vectorization
-
-Another important difference concerns the definition of functions and the handling of numerical data. Python functions use \`def\` and an explicit \`return\` statement to send a result back. R functions use \`function()\` and normally return the last evaluated expression. A further practical difference is vectorization: R arithmetic naturally applies to numeric vectors, whereas ordinary Python lists generally require iteration or a library such as NumPy for element-wise numerical operations \[\@rcore2025\].
+Another important difference concerns the definition of functions and the handling of numerical data. Python functions use \`def\` and an explicit \`return\` statement to send a result back. R functions use \`function()\` and normally return the last evaluated expression. A further practical difference is vectorization: R arithmetic naturally applies to numeric vectors, whereas ordinary Python lists generally require iteration or a library such as NumPy for element-wise numerical operations [@rcore2025].
 
 **Python**
 
@@ -167,10 +165,9 @@ add_five <- function(x) x + 5
 add_five(c(1, 2, 3)) # 6 7 8
 ```
 
-\## Data Frames: Equivalent Analytical Intent
+## Data Frames: Equivalent Analytical Intent
 
-A data frame is a rectangular dataset with named columns. It allows researchers and data analysts to store, organize, and analyze data. Python analysts often use pandas to create and manipulate data frames. R provides the built-in \`data.frame()\` structure, and analysts commonly use \`dplyr\` to manipulate and transform data. The following examples filter scores of at least 80 and calculate their average. Both produce the value 88, although the syntax and libraries differ. It is important to distinguish library operations from core-language syntax \[\@wickham2023r4ds; \@wickham2023dplyr\].
-
+A data frame is a rectangular dataset with named columns. It allows researchers and data analysts to store, organize, and analyze data. Python analysts often use pandas to create and manipulate data frames. R provides the built-in \`data.frame()\` structure, and analysts commonly use \`dplyr\` to manipulate and transform data. The following examples filter scores of at least 80 and calculate their average. Both produce the value 88, although the syntax and libraries differ. It is important to distinguish library operations from core-language syntax [@wickham2023; @dplyr2023].
 
 **Python**
 
@@ -200,29 +197,43 @@ mean(df$score[df$score >= 80])
 # 88
 ```
 
+## Interpretation and Limitations
 
-\## Interpretation and Limitations
+Despite their advantages, Python and R are not interchangeable, and both have limitations. Python offers a broad range of general-purpose applications, but the original comparison notes that R has a more extensive range of specialized statistical functions and packages. Python can also be slower than lower-level languages such as C++ or Java for some computational tasks. R has a steeper learning curve for some beginners. Its versatility for general-purpose programming is more limited because it is primarily designed for statistical analysis and data visualization [@idrees2024].
 
-Despite their advantages, Python and R are not interchangeable, and both have limitations. Python offers a broad range of general-purpose applications, but the original comparison notes that R has a more extensive range of specialized statistical functions and packages. Python can also be slower than lower-level languages such as C++ or Java for some computational tasks. R has a steeper learning curve for some beginners. Its versatility for general-purpose programming is more limited because it is primarily designed for statistical analysis and data visualization \[\@idrees2024\].
-
-\## Conclusion
+## Conclusion
 
 Python and R are both powerful programming languages that play an important role in modern data analysis. Although they share many similarities, understanding how their syntax differs helps users apply them more efficiently. Ultimately, the choice between the two languages depends on the requirements of the project, the user's experience, and the tasks that need to be completed.
 
-\## References
+## References
 
-\# Appendix
+::: {#refs}
+:::
 
-\## Affidavit
-
+## Affidavit
 I hereby affirm that this submitted paper was authored unaided and solely by me. Additionally, no other sources than those in the reference list were used. Parts of this paper, including tables and figures, that have been taken either verbatim or analogously from other works have in each case been properly cited with regard to their origin and authorship. This paper, either in parts or in its entirety, be it in the same or similar form, has not been submitted to any other examination board and has not been published.
 
 I acknowledge that the university may use plagiarism detection software to check my thesis. I agree to cooperate with any investigation of suspected plagiarism and to provide any additional information or evidence requested by the university.
 
-\*\*Signature:\*\* Sloan Hedi Tchakoutio 
+**Checklist:**
 
-\*\*Date:\*\* December 11, 2026 
+- [x] My handout contains 3-5 pages of text (The front page, the affidavit, and the reference list do not count).
+- [x] My submission contains the Quarto file of the handout.
+- [x] My submission contains the Quarto file of the presentation.
+- [x] My submission contains the HTML file of the handout.
+- [x] My submission contains the HTML file of the presentation.
+- [x] My submission contains the PDF file of the handout.
+- [x] My submission contains the PDF file of the presentation.
+- [x] The title page of my presentation and handout contain personal details (name, email, matriculation number).
+- [x] My handout contains a bibliography, created using BibTeX with an APA citation style.
+- [x] Either the handout or the presentation contains R code that verifies my expertise in coding.
+- [x] The Affidavit is filled out correctly.
+- [x] The PDF and HTML files of the presentation and the handout are published on GitHub Pages.
+- [x] I submitted a pull request to the repository <https://github.com/hubchev/make_a_pull_request>, where I added my GitHub username and the repository related to this submission to the file <https://github.com/hubchev/make_a_pull_request/dadm_ws26.md>.
 
-\*\*Place:\*\* Cologne
+**Name:** Sloan Hedi Tchakoutio
 
+**Date:** December 16th, 2026
+
+**Place:** Cologne, Germany
 
