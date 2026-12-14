@@ -1,5 +1,5 @@
 ---
-title: " Understanding Syntax: Python and R Compared  "
+title: "Understanding Syntax: Python and R Compared"
 subtitle: "The contrast between Python and R"
 
 author:
@@ -12,17 +12,29 @@ format:
   apaquarto-html:
     toc: false
     number-sections: false
-
+    embed-resources: true
   apaquarto-pdf:
     number-sections: false
+    papersize: a4
+    latex-auto-install: false
+    mainfont: "TeX Gyre Termes"
+    mainfontfallback: []
+    monofontfallback: []
 
 bibliography: references.bib
 nocite: |
   @*
 lang: en
+
+documentmode: stu
+course: "Data Analysis for Decision-Making"
+professor: "Prof. Dr. Stephan Huber"
+duedate: "December 16, 2026"
+note: "Matriculation Number: 401305235"
 ---
 
-# Understanding Syntax: Python and R Compared
+
+
 
 ## Introduction
 
